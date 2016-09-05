@@ -12,6 +12,7 @@
 1. 개발
   * [머터리얼 디자인(한글)](https://davidhyk.github.io/google-design-ko/what-is-material/elevation-shadows.html#elevation-shadows-object-relationships)
   * [안드로이드 단축키 모음] (http://kkangeva.tistory.com/42)
+  * [안드로이드 코딩 가이드] (http://kkangeva.tistory.com/40)
 2. 일상
 
 3. 기타
