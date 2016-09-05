@@ -27,3 +27,4 @@
   * [생활코딩] (https://opentutorials.org/course/1)
   * [SuperCharge 를 이용한 자신 핸드폰 고속충전하기] (http://tirasol.untitle.org/158)
   * [클라우드 서비스 완전정복] (http://www.bloter.net/archives/252096)
+  * [코딩용 폰트는 왜 필요한가?] (http://ppss.kr/archives/66633)
