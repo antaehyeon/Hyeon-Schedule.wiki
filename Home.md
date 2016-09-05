@@ -21,6 +21,7 @@
   2. 아두이노
     * [압력센서를 이용하여 힘 측정](http://kocoafab.cc/tutorial/view/105)
 2. 일상
+  * [프로그래밍의 전반적인 정보가 있는 블로그](http://horajjan.blog.me/)
 
 3. 기타
   * [생활코딩] (https://opentutorials.org/course/1)
