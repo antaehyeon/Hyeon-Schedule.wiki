@@ -1,1 +1,2 @@
-Welcome to the Hyeon-Schedule wiki!
+2016년 9월 6일부터 시작한 Wiki 입니다.
+앞으로의 일정과 할일 등을 적어놓을 예정입니다.
