@@ -28,3 +28,4 @@
   * [SuperCharge 를 이용한 자신 핸드폰 고속충전하기] (http://tirasol.untitle.org/158)
   * [클라우드 서비스 완전정복] (http://www.bloter.net/archives/252096)
   * [코딩용 폰트는 왜 필요한가?] (http://ppss.kr/archives/66633)
+  * [마크다운 문법] (http://blog.kalkin7.com/2014/02/05/wordpress-markdown-quick-reference-for-koreans/)
