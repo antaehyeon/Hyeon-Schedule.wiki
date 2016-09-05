@@ -17,6 +17,9 @@
     * [안드로이드 유용한 팁 정리] (http://techjun.com/1450)
     * [안드로이드 스튜디오 불필요한 플러그인] (http://apphappy.tistory.com/4)
     * [안드로이드 gradle 빌드속도 개선하기] (https://blog.asamaru.net/2015/09/29/android-gradle-builds-speed-up/)
+
+  2. 아두이노
+    * [압력센서를 이용하여 힘 측정](http://kocoafab.cc/tutorial/view/105)
 2. 일상
 
 3. 기타
