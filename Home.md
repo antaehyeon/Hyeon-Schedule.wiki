@@ -19,7 +19,7 @@
 ***
 
 # 확인
-* 2016 K-Global 공모전 (http://www.bizinfo.go.kr/see/seea/selectSEEA140Detail.do?menuId=80001001001&pblancId=PBLN_000000000006508)
+* [2016 K-Global 공모전] (http://www.bizinfo.go.kr/see/seea/selectSEEA140Detail.do?menuId=80001001001&pblancId=PBLN_000000000006508)
 
 ***
 
