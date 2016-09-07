@@ -52,11 +52,15 @@
 2. 일상
   * [프로그래밍의 전반적인 정보가 있는 블로그](http://horajjan.blog.me/)
 
-3. 기타
+3. 디자인
+  * [Flat Icon](http://www.flaticon.com/)
+  * [365PSD](http://kr.365psd.com/)
+  * [Good Design Splash screen](https://www.google.co.kr/search?q=Iphone+Splash&newwindow=1&safe=off&biw=1466&bih=933&source=lnms&tbm=isch&sa=X&ved=0ahUKEwiq9Na41_3OAhXJo5QKHaaPAfQQ_AUIBigB#newwindow=1&safe=off&tbm=isch&q=good+splash+screen+design)
+ * [Iphone Splash] (https://www.google.co.kr/search?q=Iphone+Splash&newwindow=1&safe=off&biw=1466&bih=933&source=lnms&tbm=isch&sa=X&ved=0ahUKEwiq9Na41_3OAhXJo5QKHaaPAfQQ_AUIBigB)
+
+4. 기타
   * [생활코딩] (https://opentutorials.org/course/1)
   * [SuperCharge 를 이용한 자신 핸드폰 고속충전하기] (http://tirasol.untitle.org/158)
   * [클라우드 서비스 완전정복] (http://www.bloter.net/archives/252096)
   * [코딩용 폰트는 왜 필요한가?] (http://ppss.kr/archives/66633)
   * [마크다운 문법] (http://blog.kalkin7.com/2014/02/05/wordpress-markdown-quick-reference-for-koreans/)
-  * [Flat Icon](http://www.flaticon.com/)
-  * [365PSD](http://kr.365psd.com/)
