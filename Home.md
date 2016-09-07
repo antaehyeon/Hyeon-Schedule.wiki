@@ -16,7 +16,10 @@
 * 11.28(월) 14:00~17:00 코엑스 401호 : 지식강연 ICT DREAM CONCERT 3차
 * 070 7019 3926 프로보노 기자재 담당 (ICBanq)
 
+***
 
+# 확인
+* 2016 K-Global 공모전 (http://www.bizinfo.go.kr/see/seea/selectSEEA140Detail.do?menuId=80001001001&pblancId=PBLN_000000000006508)
 
 ***
 
