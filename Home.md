@@ -67,6 +67,7 @@
     * [안드로이드 스튜디오 불필요한 플러그인] (http://apphappy.tistory.com/4)
     * [안드로이드 gradle 빌드속도 개선하기] (https://blog.asamaru.net/2015/09/29/android-gradle-builds-speed-up/)
     * [안드로이드 앱 강의] (http://onycomict.com/board/bbs/board.php?bo_table=class&page=11)
+    * [안드로이드 실행 시 최근프로젝트 열리는것 막기] (http://blog.naver.com/PostView.nhn?blogId=eominsuk55&logNo=220597823353&redirect=Dlog&widgetTypeCall=true)
 
 
 
