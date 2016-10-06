@@ -88,6 +88,7 @@
   * [365PSD](http://kr.365psd.com/)
   * [Good Design Splash screen](https://www.google.co.kr/search?q=Iphone+Splash&newwindow=1&safe=off&biw=1466&bih=933&source=lnms&tbm=isch&sa=X&ved=0ahUKEwiq9Na41_3OAhXJo5QKHaaPAfQQ_AUIBigB#newwindow=1&safe=off&tbm=isch&q=good+splash+screen+design)
  * [Iphone Splash] (https://www.google.co.kr/search?q=Iphone+Splash&newwindow=1&safe=off&biw=1466&bih=933&source=lnms&tbm=isch&sa=X&ved=0ahUKEwiq9Na41_3OAhXJo5QKHaaPAfQQ_AUIBigB)
+ * [안드로이드에서 제공하는 컬러] (https://material.google.com/style/color.html#color-color-palette)
 
 4. 기타
   * [생활코딩] (https://opentutorials.org/course/1)
