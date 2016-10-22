@@ -76,6 +76,7 @@
     * [안드로이드 실행 시 최근프로젝트 열리는것 막기] (http://blog.naver.com/PostView.nhn?blogId=eominsuk55&logNo=220597823353&redirect=Dlog&widgetTypeCall=true)
     * [안드로이드 Layout 배치 시 이거하나면 끝] (http://egloos.zum.com/mightyfine/v/309033)
     * [안드로이드 한글 깨짐 현상 고치기] (http://thdev.tech/androiddev/2016/09/21/Android-Studio-Layout-Preview-Not-Korean.html)
+    * [안드로이드 Application Class] (http://www.devs.kr/study/605)
 
 
 
