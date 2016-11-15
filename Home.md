@@ -77,7 +77,7 @@
     * [안드로이드 Layout 배치 시 이거하나면 끝] (http://egloos.zum.com/mightyfine/v/309033)
     * [안드로이드 한글 깨짐 현상 고치기] (http://thdev.tech/androiddev/2016/09/21/Android-Studio-Layout-Preview-Not-Korean.html)
     * [안드로이드 Application Class] (http://www.devs.kr/study/605)
-    * [안드로이드 외부프로젝트 모듈 추가 및 사용법 (http://bonoogi.postype.com/post/1295/)
+    * [안드로이드 외부프로젝트 모듈 추가 및 사용법] (http://bonoogi.postype.com/post/1295/)
 
 
 
@@ -85,6 +85,7 @@
     * [압력센서를 이용하여 힘 측정](http://kocoafab.cc/tutorial/view/105)
 2. 일상
   * [프로그래밍의 전반적인 정보가 있는 블로그](http://horajjan.blog.me/)
+  * [After Effect 강좌] (http://blog.naver.com/pthansae/166407243
 
 3. 디자인
   * [Flat Icon](http://www.flaticon.com/)
