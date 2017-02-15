@@ -78,6 +78,8 @@
     * [안드로이드 한글 깨짐 현상 고치기] (http://thdev.tech/androiddev/2016/09/21/Android-Studio-Layout-Preview-Not-Korean.html)
     * [안드로이드 Application Class] (http://www.devs.kr/study/605)
     * [안드로이드 외부프로젝트 모듈 추가 및 사용법] (http://bonoogi.postype.com/post/1295/)
+    * [안드로이드 스튜디오 플러그인] (http://stanleykou.tistory.com/entry/Android-studio%EC%9D%98-%EC%9C%A0%EC%9A%A9%ED%95%9C-%ED%94%8C%EB%9F%AC%EA%B7%B8%EC%9D%B8)
+    * [안드로이드 스튜디오 플러그인2] (http://coolsharp.blogspot.kr/2015/04/blog-post_2.html)
 
 
 
