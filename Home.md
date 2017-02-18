@@ -109,3 +109,4 @@
 5. 리눅스
 
   * [리눅스 명령어] (http://slayer95.tistory.com/entry/Tip%EB%A6%AC%EB%88%85%EC%8A%A4-%ED%84%B0%EB%AF%B8%EB%84%90-%EB%AA%85%EB%A0%B9%EC%96%B4-%EB%AA%A8%EC%9D%8C)
+  * [VMware7 에서 네트워크 잡기] (http://redkreuz.tistory.com/164)
