@@ -4,6 +4,13 @@
 앞으로의 일정과 할일 등을 적어놓을 예정입니다.
 
 ***
+## ANY DESK
+# GTX 970
+* desktop-87au7om@ad
+# SEJONG R280X
+* desktop-hdkhsef@ad
+
+***
 
 # 목표
 ## 4학년 때 ZOYI 인턴 지원, 합격하기!
