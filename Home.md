@@ -95,13 +95,13 @@
     * [압력센서를 이용하여 힘 측정](http://kocoafab.cc/tutorial/view/105)
 2. 일상
   * [프로그래밍의 전반적인 정보가 있는 블로그](http://horajjan.blog.me/)
-  * [After Effect 강좌] (http://blog.naver.com/pthansae/166407243)
+  * [After Effect 강좌](http://blog.naver.com/pthansae/166407243)
 
 3. 디자인
   * [Flat Icon](http://www.flaticon.com/)
   * [365PSD](http://kr.365psd.com/)
   * [Good Design Splash screen](https://www.google.co.kr/search?q=Iphone+Splash&newwindow=1&safe=off&biw=1466&bih=933&source=lnms&tbm=isch&sa=X&ved=0ahUKEwiq9Na41_3OAhXJo5QKHaaPAfQQ_AUIBigB#newwindow=1&safe=off&tbm=isch&q=good+splash+screen+design)
- * [Iphone Splash] (https://www.google.co.kr/search?q=Iphone+Splash&newwindow=1&safe=off&biw=1466&bih=933&source=lnms&tbm=isch&sa=X&ved=0ahUKEwiq9Na41_3OAhXJo5QKHaaPAfQQ_AUIBigB)
+ * [Iphone Splash](https://www.google.co.kr/search?q=Iphone+Splash&newwindow=1&safe=off&biw=1466&bih=933&source=lnms&tbm=isch&sa=X&ved=0ahUKEwiq9Na41_3OAhXJo5QKHaaPAfQQ_AUIBigB)
  * [안드로이드에서 제공하는 컬러가이드](https://material.google.com/style/color.html#color-color-palette)
  * [Android Material Library](https://github.com/navasmdc/MaterialDesignLibrary)
  * [안드로이드 Layout 총정리](http://azdesigntm.com/329)
