@@ -6,7 +6,7 @@
 ***
 ## ANY DESK
 ### GTX 970
-* desktop-87au7om@ad
+* desktop-uc0f1pk@ad
 ### SEJONG R280X
 * desktop-jpf0ast@ad
 
