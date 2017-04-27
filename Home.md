@@ -113,6 +113,7 @@
   * [코딩용 폰트는 왜 필요한가?](http://ppss.kr/archives/66633)
   * [마크다운 문법](http://blog.kalkin7.com/2014/02/05/wordpress-markdown-quick-reference-for-koreans/)
   * [IBM DEVELOPER](https://developer.ibm.com/kr/)
+  * [Package control] (https://packagecontrol.io/)
 
 5. 리눅스
 
