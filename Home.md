@@ -9,6 +9,8 @@
 * desktop-uc0f1pk@ad
 ### SEJONG R280X
 * desktop-jpf0ast@ad
+### MY oneDrive
+* [LINK](https://sejonguniversity-my.sharepoint.com/personal/antaehyeon_sju_ac_kr/_layouts/15/onedrive.aspx)
 
 ***
 
