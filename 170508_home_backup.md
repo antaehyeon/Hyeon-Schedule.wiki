@@ -1,0 +1,123 @@
+# Hyeon Wiki
+
+2016년 9월 6일부터 시작한 Wiki 입니다.  
+앞으로의 일정과 할일 등을 적어놓을 예정입니다.
+
+***
+## ANY DESK
+### GTX 970
+* desktop-uc0f1pk@ad
+### SEJONG R280X
+* desktop-jpf0ast@ad
+### MY oneDrive
+* [LINK](https://sejonguniversity-my.sharepoint.com/personal/antaehyeon_sju_ac_kr/_layouts/15/onedrive.aspx)
+
+***
+
+# 목표
+## 4학년 때 ZOYI 인턴 지원, 합격하기!
+* [ZOYI](https://zoyi.co/)
+* 학부 2~3학년 수준의 자료구조 및 알고리즘 기본 지식 보유
+* C, C++, Java 또는 기타 프로그래밍 언어를 사용해 간단한 프로그래밍 가능
+* 성장 의욕이 크고 배우고자 하는 의지가 강한 분
+* (리서치 분야에 한해) 학부 4학년 수준의 CS 분야(머신러닝 or 딥러닝 or 컴퓨터 비전)에 대한 지식
+
+***
+
+# 일정 확인
+* 9.13(화) 오후6시까지 : (프로보노)팀 소개자료 제출
+* 9.19(월) 6시 : 프로보노 PPT 제출  
+  각팀별 발표시간은 5분이내 (길게 희망하는 팀은 10분이내로)의 PPT자료를 만들어주시고
+  * 한이음 사이트 프로젝트 개요 수정
+  * 멘토님과 만난 사진 제공 
+* 9.24(금) 오전10시 : 서울시 멘토링데이 (인원문제로 2명만참가 - 02 2126 4612)
+* 9.24(토) : 프로보노 데이
+* 9.26(일) : 한이음데이 제출
+* 10.20(목) 14:00~15:40 부산 경성대학교 : 지식강연 ICT DREAM CONCERT 2차
+* 11.28(월) 14:00~17:00 코엑스 401호 : 지식강연 ICT DREAM CONCERT 3차
+* 070 7019 3926 프로보노 기자재 담당 (ICBanq)
+
+* 컴퓨터공학과 학술제 접수마감일 19일 - 발표일 언제? 이에대한 준비는 되고있는지
+* 컴퓨터공학과 학술제에 남을것인지 말것인지 / 16기 전체
+* 프로보노 ICT 최종발표일 전화해서 확인할 것
+* 프로보노 기자재 남은금액 확인할 것
+* 서울시 앱 공모전 영상 어떻게?
+
+***
+
+# 확인
+* [2016 K-Global 공모전](http://www.bizinfo.go.kr/see/seea/selectSEEA140Detail.do?menuId=80001001001&pblancId=PBLN_000000000006508)
+
+***
+
+# 일기
+* [2016-09-06](2016-09-06)
+* [2016-09-07](20160907)
+* [2016-09-08](20160908)
+* [2016-09-13](20160913)
+* [2016-09-15](20160915)
+
+
+***
+
+# 금액 채납
+* 8월18일, 55,710원 (제누이노, 블루투스 모듈)
+* 9월6일, 23,700원 (커피숍)
+* 9월1일, 55,374원 (플로라)
+* 2,000원 (다이소) - 성민경
+* 10,000원 (송도, 자전거대여) - 성민경
+* 4,400원 (송도, 택시비) - 성민경  
+* 11,900원 (악어클립) - 안태현  
+총액 : 163,084원
+
+***
+# 유용한 정보들
+
+1. 개발
+  1. 안드로이드
+    * [머터리얼 디자인(한글)](https://davidhyk.github.io/google-design-ko/what-is-material/elevation-shadows.html#elevation-shadows-object-relationships)
+    * [안드로이드 단축키 모음](http://kkangeva.tistory.com/42)
+    * [안드로이드 코딩 가이드](http://kkangeva.tistory.com/40)
+    * [안드로이드 유용한 팁 정리](http://techjun.com/1450)
+    * [안드로이드 스튜디오 불필요한 플러그인](http://apphappy.tistory.com/4)
+    * [안드로이드 gradle 빌드속도 개선하기](https://blog.asamaru.net/2015/09/29/android-gradle-builds-speed-up/)
+    * [안드로이드 앱 강의](http://onycomict.com/board/bbs/board.php?bo_table=class&page=11)
+    * [안드로이드 실행 시 최근프로젝트 열리는것 막기](http://blog.naver.com/PostView.nhn?blogId=eominsuk55&logNo=220597823353&redirect=Dlog&widgetTypeCall=true)
+    * [안드로이드 Layout 배치 시 이거하나면 끝](http://egloos.zum.com/mightyfine/v/309033)
+    * [안드로이드 한글 깨짐 현상 고치기](http://thdev.tech/androiddev/2016/09/21/Android-Studio-Layout-Preview-Not-Korean.html)
+    * [안드로이드 Application Class](http://www.devs.kr/study/605)
+    * [안드로이드 외부프로젝트 모듈 추가 및 사용법](http://bonoogi.postype.com/post/1295/)
+    * [안드로이드 스튜디오 플러그인](http://stanleykou.tistory.com/entry/Android-studio%EC%9D%98-%EC%9C%A0%EC%9A%A9%ED%95%9C-%ED%94%8C%EB%9F%AC%EA%B7%B8%EC%9D%B8)
+    * [안드로이드 스튜디오 플러그인2](http://coolsharp.blogspot.kr/2015/04/blog-post_2.html)
+    * [안드로이드 RelativeLayout 총정리](http://freehoon.tistory.com/entry/%EC%95%88%EB%93%9C%EB%A1%9C%EC%9D%B4%EB%93%9C-%EB%B7%B0%EA%B7%B8%EB%A3%B9-RelativeLayout)
+
+
+
+  2. 아두이노
+    * [압력센서를 이용하여 힘 측정](http://kocoafab.cc/tutorial/view/105)
+2. 일상
+  * [프로그래밍의 전반적인 정보가 있는 블로그](http://horajjan.blog.me/)
+  * [After Effect 강좌](http://blog.naver.com/pthansae/166407243)
+
+3. 디자인
+  * [Flat Icon](http://www.flaticon.com/)
+  * [365PSD](http://kr.365psd.com/)
+  * [Good Design Splash screen](https://www.google.co.kr/search?q=Iphone+Splash&newwindow=1&safe=off&biw=1466&bih=933&source=lnms&tbm=isch&sa=X&ved=0ahUKEwiq9Na41_3OAhXJo5QKHaaPAfQQ_AUIBigB#newwindow=1&safe=off&tbm=isch&q=good+splash+screen+design)
+ * [Iphone Splash](https://www.google.co.kr/search?q=Iphone+Splash&newwindow=1&safe=off&biw=1466&bih=933&source=lnms&tbm=isch&sa=X&ved=0ahUKEwiq9Na41_3OAhXJo5QKHaaPAfQQ_AUIBigB)
+ * [안드로이드에서 제공하는 컬러가이드](https://material.google.com/style/color.html#color-color-palette)
+ * [Android Material Library](https://github.com/navasmdc/MaterialDesignLibrary)
+ * [안드로이드 Layout 총정리](http://azdesigntm.com/329)
+
+4. 기타
+  * [생활코딩](https://opentutorials.org/course/1)
+  * [SuperCharge 를 이용한 자신 핸드폰 고속충전하기](http://tirasol.untitle.org/158)
+  * [클라우드 서비스 완전정복](http://www.bloter.net/archives/252096)
+  * [코딩용 폰트는 왜 필요한가?](http://ppss.kr/archives/66633)
+  * [마크다운 문법](http://blog.kalkin7.com/2014/02/05/wordpress-markdown-quick-reference-for-koreans/)
+  * [IBM DEVELOPER](https://developer.ibm.com/kr/)
+  * [Package control](https://packagecontrol.io/)
+
+5. 리눅스
+
+  * [리눅스 명령어](http://slayer95.tistory.com/entry/Tip%EB%A6%AC%EB%88%85%EC%8A%A4-%ED%84%B0%EB%AF%B8%EB%84%90-%EB%AA%85%EB%A0%B9%EC%96%B4-%EB%AA%A8%EC%9D%8C)
+  * [VMware7 에서 네트워크 잡기](http://redkreuz.tistory.com/164)
