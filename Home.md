@@ -6,7 +6,7 @@
 앞으로의 일정과 할일 등을 적어놓을 예정입니다.
 
 ***
-## ANY DESK
+## [ANY DESK](https://download.anydesk.com/AnyDesk.exe?_ga=2.153814714.348992342.1494202368-2044149151.1491955530)
 ### GTX 970
 * desktop-uc0f1pk@ad
 ### SEJONG R280X
