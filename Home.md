@@ -72,6 +72,7 @@
   * [마크다운 문법](http://blog.kalkin7.com/2014/02/05/wordpress-markdown-quick-reference-for-koreans/)
   * [IBM DEVELOPER](https://developer.ibm.com/kr/)
   * [Package control](https://packagecontrol.io/)
+  * [Git Ignore](https://www.gitignore.io/)
 
 5. 리눅스
 
