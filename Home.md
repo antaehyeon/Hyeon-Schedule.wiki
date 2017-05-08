@@ -47,8 +47,6 @@
     * [안드로이드 스튜디오 플러그인2](http://coolsharp.blogspot.kr/2015/04/blog-post_2.html)
     * [안드로이드 RelativeLayout 총정리](http://freehoon.tistory.com/entry/%EC%95%88%EB%93%9C%EB%A1%9C%EC%9D%B4%EB%93%9C-%EB%B7%B0%EA%B7%B8%EB%A3%B9-RelativeLayout)
 
-
-
   2. 아두이노
     * [압력센서를 이용하여 힘 측정](http://kocoafab.cc/tutorial/view/105)
 2. 일상
@@ -78,3 +76,6 @@
 
   * [리눅스 명령어](http://slayer95.tistory.com/entry/Tip%EB%A6%AC%EB%88%85%EC%8A%A4-%ED%84%B0%EB%AF%B8%EB%84%90-%EB%AA%85%EB%A0%B9%EC%96%B4-%EB%AA%A8%EC%9D%8C)
   * [VMware7 에서 네트워크 잡기](http://redkreuz.tistory.com/164)
+
+6. 잡 지식
+  * [동영상 BitRate, Interace, Progressive, FPS, Resolution](http://airensoft.github.io/2016/06/09/Four-main-factors-that-determine-the-image-quality-of-the-video/)
