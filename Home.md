@@ -8,7 +8,7 @@
 ***
 ## [ANY DESK](https://download.anydesk.com/AnyDesk.exe?_ga=2.153814714.348992342.1494202368-2044149151.1491955530)
 ### GTX 970
-* desktop-et073ic@ad
+* 418 772 891
 ### SEJONG R280X
 * desktop-jpf0ast@ad
 ### [MY oneDrive](https://sejonguniversity-my.sharepoint.com/personal/antaehyeon_sju_ac_kr/_layouts/15/onedrive.aspx)
