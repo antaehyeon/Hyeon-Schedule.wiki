@@ -48,6 +48,11 @@
 
   2. 아두이노
     * [압력센서를 이용하여 힘 측정](http://kocoafab.cc/tutorial/view/105)
+
+  3. WEB
+    * [inline / block / inline-block 차이](http://blog.naver.com/PostView.nhn?blogId=leesd88&logNo=220682157303)
+
+
 2. 일상
   * [프로그래밍의 전반적인 정보가 있는 블로그](http://horajjan.blog.me/)
   * [After Effect 강좌](http://blog.naver.com/pthansae/166407243)
