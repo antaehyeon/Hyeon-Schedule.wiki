@@ -46,10 +46,10 @@
     * [안드로이드 스튜디오 플러그인2](http://coolsharp.blogspot.kr/2015/04/blog-post_2.html)
     * [안드로이드 RelativeLayout 총정리](http://freehoon.tistory.com/entry/%EC%95%88%EB%93%9C%EB%A1%9C%EC%9D%B4%EB%93%9C-%EB%B7%B0%EA%B7%B8%EB%A3%B9-RelativeLayout)
 
-  2. 아두이노
+  * 아두이노
     * [압력센서를 이용하여 힘 측정](http://kocoafab.cc/tutorial/view/105)
 
-  3. WEB
+  * WEB
     * [inline / block / inline-block 차이](http://blog.naver.com/PostView.nhn?blogId=leesd88&logNo=220682157303)
 
 
