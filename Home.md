@@ -28,8 +28,8 @@
 
 # 유용한 정보들
 
-1. 개발
-  * 1. 안드로이드
+* 개발
+  * 안드로이드
     * [머터리얼 디자인(한글)](https://davidhyk.github.io/google-design-ko/what-is-material/elevation-shadows.html#elevation-shadows-object-relationships)
     * [안드로이드 단축키 모음](http://kkangeva.tistory.com/42)
     * [안드로이드 코딩 가이드](http://kkangeva.tistory.com/40)
