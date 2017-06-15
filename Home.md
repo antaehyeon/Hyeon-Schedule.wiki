@@ -10,7 +10,9 @@
 ### GTX 970
 * 418 772 891
 ### SEJONG R280X
-* desktop-jpf0ast@ad
+* desktop-jpf0ast-1@ad
+* 440 438 662
+
 ### [MY oneDrive](https://sejonguniversity-my.sharepoint.com/personal/antaehyeon_sju_ac_kr/_layouts/15/onedrive.aspx)
 
 ***
