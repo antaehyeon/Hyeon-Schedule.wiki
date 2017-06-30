@@ -8,7 +8,8 @@
 ***
 ## [ANY DESK](https://download.anydesk.com/AnyDesk.exe?_ga=2.153814714.348992342.1494202368-2044149151.1491955530)
 ### GTX 970
-* 418 772 891
+* desktop-j6a4hd3@ad
+* 622 667 806
 ### SEJONG R280X
 * desktop-jpf0ast-1@ad
 * 440 438 662
