@@ -59,7 +59,7 @@
     * [string to int, int to string](http://arer.tistory.com/43)
     * [정렬에 대한 모든것](http://anster.tistory.com/147)
     * [C++ STL, SORT](http://gshscs.tistory.com/11)
-    * [소수구하기, 에라스토테네스 알고리즘] (https://m.blog.naver.com/PostView.nhn?blogId=occidere&logNo=220793078545&proxyReferer=https%3A%2F%2Fwww.google.co.kr%2F)
+    * [소수구하기, 에라스토테네스 알고리즘](https://m.blog.naver.com/PostView.nhn?blogId=occidere&logNo=220793078545&proxyReferer=https%3A%2F%2Fwww.google.co.kr%2F)
 
 
 2. 일상
