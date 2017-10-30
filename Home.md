@@ -60,6 +60,7 @@
     * [정렬에 대한 모든것](http://anster.tistory.com/147)
     * [C++ STL, SORT](http://gshscs.tistory.com/11)
     * [소수구하기, 에라스토테네스 알고리즘](https://m.blog.naver.com/PostView.nhn?blogId=occidere&logNo=220793078545&proxyReferer=https%3A%2F%2Fwww.google.co.kr%2F)
+    * [2차원 배열 동적할당, C++](http://hashcode.co.kr/questions/288/new%EB%A1%9C-2%EC%B0%A8%EC%9B%90-%EB%B0%B0%EC%97%B4-%EB%A7%8C%EB%93%A4%EA%B8%B0)
 
 
 2. 일상
