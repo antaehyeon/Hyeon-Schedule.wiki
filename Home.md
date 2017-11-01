@@ -64,6 +64,7 @@
     * [C++, 2차원 배열 함수로 전달하기](http://hashcode.co.kr/questions/764/2%EC%B0%A8%EC%9B%90-%EB%B0%B0%EC%97%B4%EC%9D%84-%ED%95%A8%EC%88%98%EB%A1%9C-%EC%A0%84%EB%8B%AC%ED%95%A0-%EC%88%98%EA%B0%80-%EC%97%86%EC%8A%B5%EB%8B%88%EB%8B%A4)
     * [Tuple CLASS](http://egloos.zum.com/sweeper/v/2994673)
     * [Vector](http://dream-cy.tistory.com/4)
+    * [왜 using namespace std 를 쓰지 말라는 건가요?](http://hashcode.co.kr/questions/80/%EC%99%9C-using-namespace-std%EB%A5%BC-%EC%93%B0%EC%A7%80-%EB%A7%90%EB%9D%BC%EB%8A%94%EA%B1%B0%EC%97%90%EC%9A%94)
 
 
 
