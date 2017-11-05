@@ -66,6 +66,7 @@
     * [Vector](http://dream-cy.tistory.com/4)
     * [왜 using namespace std 를 쓰지 말라는 건가요?](http://hashcode.co.kr/questions/80/%EC%99%9C-using-namespace-std%EB%A5%BC-%EC%93%B0%EC%A7%80-%EB%A7%90%EB%9D%BC%EB%8A%94%EA%B1%B0%EC%97%90%EC%9A%94)
     * [C++ struct와 class의 다른점](http://egloos.zum.com/minjang/v/2049827)
+    * [set 정리 및 예제](http://hyeonstorage.tistory.com/327)
 
 
 2. 일상
