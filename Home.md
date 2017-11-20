@@ -94,6 +94,7 @@
   * [Git Ignore](https://www.gitignore.io/)
   * [Sublime Text3 Setting File](http://thyn.asuscomm.com:8080/antaehyeon/Utility,%20%ec%9c%a0%ed%8b%b8%eb%a6%ac%ed%8b%b0/SublimeText%20Setting.exe)
   * [대중교통 API](https://lab.odsay.com/)
+  * [개발자에게 맥을 추천하는 이유](https://medium.com/@idchoi2/%EA%B0%9C%EB%B0%9C%EC%9E%90%EC%97%90%EA%B2%8C-%EB%A7%A5%EC%9D%84-%EC%B6%94%EC%B2%9C%ED%95%98%EB%8A%94-%EC%9D%B4%EC%9C%A0-51355e56dab3)
 
 5. 리눅스
 
