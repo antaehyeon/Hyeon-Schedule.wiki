@@ -96,6 +96,7 @@
   * [대중교통 API](https://lab.odsay.com/)
   * [개발자에게 맥을 추천하는 이유](https://medium.com/@idchoi2/%EA%B0%9C%EB%B0%9C%EC%9E%90%EC%97%90%EA%B2%8C-%EB%A7%A5%EC%9D%84-%EC%B6%94%EC%B2%9C%ED%95%98%EB%8A%94-%EC%9D%B4%EC%9C%A0-51355e56dab3)
   * [git Push 한 것 되돌리기](http://g0n4k00.tistory.com/entry/Git-add-%EC%B7%A8%EC%86%8C-git-commit-%EC%B7%A8%EC%86%8C-git-reset-%EC%B7%A8%EC%86%8C-git-push-%EC%B7%A8%EC%86%8C)
+  * [실무 개발자에게 알고리즘은 덜 중요할까](https://medium.com/@ghilbut/%EC%8B%A4%EB%AC%B4-%EA%B0%9C%EB%B0%9C%EC%9E%90%EC%97%90%EA%B2%8C-%EC%95%8C%EA%B3%A0%EB%A6%AC%EC%A6%98%EC%9D%80-%EB%8D%9C-%EC%A4%91%EC%9A%94%ED%95%A0%EA%B9%8C-fcbab7f87074)
 
 5. 리눅스
 
